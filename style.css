@@ -1,0 +1,64 @@
+* { box-sizing: border-box; }
+
+body {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 16px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1f2933;
+    background: #eef2f6;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #fff;
+    border-top: 4px solid #1d4e89;
+    border-radius: 6px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #b8c2cc;
+    border-radius: 4px;
+}
+
+button {
+    color: #fff;
+    background: #1d4e89;
+    border-color: #1d4e89;
+    cursor: pointer;
+}
+
+button:hover { background: #163d6b; }
+
+/* Student list */
+table {
+    width: 100%;
+    margin-top: 16px;
+    border: 0;
+    border-collapse: collapse;
+    background: #fff;
+}
+td {
+    padding: 10px;
+    text-align: left;
+    border: 0;
+    border-bottom: 1px solid #d9e0e7;
+}
+
+th { background: #1d4e89; color: #fff; text-transform: capitalize; }
+
+a { color: #1d4e89; margin-right: 10px; }
+
+a[href^="delete"] { color: #b42318; }
+
+h1{
+    text-align: center;
+}
